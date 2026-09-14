@@ -19,16 +19,16 @@
 add_theme_support('post-thumbnails');
 add_image_size('1200x630', 1200, 630, true);
 // square
-add_image_size('640x640', 640, 640, true);
-add_image_size('360x360', 360, 360, true);
+// add_image_size('640x640', 640, 640, true);
+// add_image_size('360x360', 360, 360, true);
 // just width
 add_image_size('1920w', 1920, 0, false);
-add_image_size('1480w', 1480, 0, false);
-add_image_size('1140w', 1140, 0, false);
+// add_image_size('1480w', 1480, 0, false);
+// add_image_size('1140w', 1140, 0, false);
 add_image_size('980w', 980, 0, false);
 add_image_size('640w', 640, 0, false);
-add_image_size('460w', 460, 0, false);
-add_image_size('360w', 360, 0, false);
+// add_image_size('460w', 460, 0, false);
+// add_image_size('360w', 360, 0, false);
 
 
 /* Footer widget */
