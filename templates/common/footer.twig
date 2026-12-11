@@ -1,8 +1,3 @@
-
-{% set devMode = (site.site_url == 'http://localhost/wordpress') ? true : false %}
-{# site.url #}
-{% set legalsId = 3 %}
-
 <div id="footer">
     <div class="container">
         <div class="row">
@@ -36,7 +31,7 @@
 
 <script>
     var temp = {
-        baseUrl: '{{ site.url }}',
+        baseUrl: '{{ site.site_url }}',
         devMode: {{ devMode ? 'true' : 'false' }}
     };
 

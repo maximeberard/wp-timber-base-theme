@@ -40,7 +40,7 @@ export class ClassFactory {
             //     return new Projects(router, $cont, context, nodeType, isHome);
             default:
                 log.info(
-                    '"' + nodeTypeName + '" has no defined route, using Page.'
+                    '"' + nodeTypeName + '" has no defined route, using Page.',
                 );
                 return new Page(router, $cont, context, nodeType, isHome);
         }
@@ -69,7 +69,7 @@ export class ClassFactory {
                 log.info(
                     '    "' +
                         nodeTypeName +
-                        '" has no defined route, using AbstractBlock.'
+                        '" has no defined route, using AbstractBlock.',
                 );
                 return new AbstractBlock(page, $cont, nodeTypeName);
         }
