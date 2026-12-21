@@ -5,6 +5,15 @@
 
     <div class="page-content page-content-{{post.post_type}}" id="{{post.slug}}-content">
         <div class="container">
+
+            {# Sample image #}
+            {% include "@templates/blocks/image.twig" with {
+                'class':'image',
+                'responsive':true,
+                'image': post.thumbnail,
+                'size':'640w'
+            } %}
+
             <h1 class="page-title">{{post.title}}</h1>
             {{post.content}}
 
@@ -27,6 +36,7 @@
                     </div>
                 </a>
             {% endfor %} #}
+
         </div>
     </div>
 

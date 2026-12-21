@@ -1,0 +1,15 @@
+<figure class="image {{ class }}-image{% if index %} image-{{ index }}{% endif %}">
+    {% set alt = image.filename %}
+    {% if image.alt %}
+        {% set alt = image.alt %}
+    {% elseif image.title %}
+        {% set alt = image.title %}
+    {% endif %}
+
+    {% set src = image['sizes'][size] %}
+    {% if isThumb %}
+        {% set src = image.src(size) %}
+    {% endif %}
+
+    <img class="img {% if responsive %}img-responsive {% endif %}{{ class }}-img" src="{{ src }}" alt="{{ alt }}">
+</figure>
